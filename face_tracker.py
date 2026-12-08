@@ -6,8 +6,6 @@ import pandas as pd
 
 """ 
 Change labels and run to train model on expressions.
-A graph will appear displaying the importance of each major facial position.
-There will also be a summary of the data with the dimensions and precision report.
 
 Click Q when finished.
 """
