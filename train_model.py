@@ -4,6 +4,11 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import classification_report
 import joblib
 
+"""
+Uploads dataset and trains model.
+A graph will appear displaying the importance of each major facial feature.
+There will also be a summary of the data with the dimensions and precision report.
+"""
 
 df = pd.read_csv("expressions.csv")
 
